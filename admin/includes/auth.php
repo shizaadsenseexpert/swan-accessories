@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/../../includes/config.php';
+require_once __DIR__ . '/../../includes/settings.php';
 
 function admin_logged_in(): bool {
     return !empty($_SESSION['is_admin']);

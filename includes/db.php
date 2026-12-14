@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/config.php';
+require_once __DIR__ . '/settings.php';
 
 function get_db(): PDO {
     static $pdo = null;
